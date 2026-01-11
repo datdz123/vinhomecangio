@@ -174,34 +174,36 @@ function gnws_scripts()
 	wp_enqueue_style('gnws-style', get_stylesheet_uri(), array(), GNWS_VERSION);
 
 	// ==================== CSS từ assets/css ====================
-		wp_enqueue_style('gnws-style-1', get_template_directory_uri() . '/assets/css/style_1.css', array(), GNWS_VERSION);
+
 	wp_enqueue_style('gnws-styles', get_template_directory_uri() . '/assets/css/styles.css', array(), GNWS_VERSION);
 	wp_enqueue_style('gnws-pum-site-styles', get_template_directory_uri() . '/assets/css/pum-site-styles.css', array(), GNWS_VERSION);
 	wp_enqueue_style('gnws-flatsome-css', get_template_directory_uri() . '/assets/css/flatsome.css', array(), GNWS_VERSION);
-
+	wp_enqueue_style('gnws-style-1', get_template_directory_uri() . '/assets/css/style_1.css', array(), GNWS_VERSION);
 
 
 	// ==================== JS ====================
 	wp_enqueue_script('jquery');
 
 	// JS từ assets/js (theo thứ tự dependencies)
-	wp_enqueue_script('gnws-wp-polyfill', get_template_directory_uri() . '/assets/js/wp-polyfill.min.js', array(), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-jquery-migrate', get_template_directory_uri() . '/assets/js/jquery-migrate.min.js', array('jquery'), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-hooks', get_template_directory_uri() . '/assets/js/hooks.min.js', array(), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-i18n', get_template_directory_uri() . '/assets/js/i18n.min.js', array(), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-hoverIntent', get_template_directory_uri() . '/assets/js/hoverIntent.min.js', array('jquery'), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-smooth-scroll', get_template_directory_uri() . '/assets/js/SmoothScroll.min.js', array(), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-core', get_template_directory_uri() . '/assets/js/core.min.js', array('jquery'), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-flatsome', get_template_directory_uri() . '/assets/js/flatsome.js', array('jquery'), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-flatsome-lazy-load', get_template_directory_uri() . '/assets/js/flatsome-lazy-load.js', array('jquery'), GNWS_VERSION, true);
+
 	wp_enqueue_script('gnws-flatsome-live-search', get_template_directory_uri() . '/assets/js/flatsome-live-search.js', array('jquery'), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-openseadragon', get_template_directory_uri() . '/assets/js/openseadragon.min.js', array(), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-pum-site-scripts', get_template_directory_uri() . '/assets/js/pum-site-scripts.js', array('jquery'), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-smush-lazy-load', get_template_directory_uri() . '/assets/js/smush-lazy-load.min.js', array(), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-v2', get_template_directory_uri() . '/assets/js/v2.js', array('jquery'), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-wp-emoji', get_template_directory_uri() . '/assets/js/wp-emoji-release.min.js', array(), GNWS_VERSION, true);
-	wp_enqueue_script('gnws-wpmss', get_template_directory_uri() . '/assets/js/wpmss.min.js', array(), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-wpmssab', get_template_directory_uri() . '/assets/js/wpmssab.min.js', array(), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-smooth-scroll', get_template_directory_uri() . '/assets/js/SmoothScroll.min.js', array(), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-wpmss', get_template_directory_uri() . '/assets/js/wpmss.min.js', array(), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-core', get_template_directory_uri() . '/assets/js/core.min.js', array('jquery'), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-pum-site-scripts', get_template_directory_uri() . '/assets/js/pum-site-scripts.js', array('jquery'), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-smush-lazy-load', get_template_directory_uri() . '/assets/js/smush-lazy-load.min.js', array(), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-wp-polyfill', get_template_directory_uri() . '/assets/js/wp-polyfill.min.js', array(), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-hoverIntent', get_template_directory_uri() . '/assets/js/hoverIntent.min.js', array('jquery'), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-flatsome', get_template_directory_uri() . '/assets/js/flatsome.js', array('jquery'), GNWS_VERSION, true);
+	wp_enqueue_script('gnws-flatsome-lazy-load', get_template_directory_uri() . '/assets/js/flatsome-lazy-load.js', array('jquery'), GNWS_VERSION, true);
+
 	wp_enqueue_script('gnws-index', get_template_directory_uri() . '/assets/js/index.js', array('jquery'), GNWS_VERSION, true);
 	wp_enqueue_script('gnws-index-1', get_template_directory_uri() . '/assets/js/index_1.js', array('jquery'), GNWS_VERSION, true);
 

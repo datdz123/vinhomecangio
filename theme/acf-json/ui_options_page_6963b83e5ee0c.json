@@ -1,0 +1,23 @@
+{
+    "key": "ui_options_page_6963b83e5ee0c",
+    "title": "Thông tin chung",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Thông tin chung",
+    "menu_slug": "thong-tin-chung",
+    "parent_slug": "cai-dat-site",
+    "advanced_configuration": false,
+    "icon_url": "",
+    "menu_title": "",
+    "position": null,
+    "redirect": false,
+    "description": "",
+    "menu_icon": [],
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": false,
+    "modified": 1768142910
+}
