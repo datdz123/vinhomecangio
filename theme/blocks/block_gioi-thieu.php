@@ -25,7 +25,7 @@ $img_2_url = $img_2_id ? wp_get_attachment_image_url($img_2_id, 'full') : '';
         <div class="row" id="row-888633072">
 
             <div id="col-2038604508" class="col small-12 large-12" data-animate="fadeInUp">
-                <div class="col-inner" style="color: #095c63;" >
+                <div class="col-inner" style="color: #095c63;">
                     <?php echo $content; ?>
                 </div>
             </div>
@@ -41,7 +41,7 @@ $img_2_url = $img_2_id ? wp_get_attachment_image_url($img_2_id, 'full') : '';
                             <img decoding="async" width="1024" height="215"
                                 src="<?php echo esc_url($img_1_url); ?>"
                                 data-src="<?php echo esc_url($img_1_url); ?>"
-                                class="lazy-load attachment-original size-original" alt="" srcset=""
+                                class="lazy-load attachment-original size-original" alt="Vinhomes Green Paradise Cần Giờ - Hình ảnh giới thiệu 1" srcset=""
                                 sizes="(max-width: 1024px) 100vw, 1024px">
                         </div>
 
@@ -57,7 +57,7 @@ $img_2_url = $img_2_id ? wp_get_attachment_image_url($img_2_id, 'full') : '';
                             <img decoding="async" width="1024" height="637"
                                 src="<?php echo esc_url($img_2_url); ?>"
                                 data-src="<?php echo esc_url($img_2_url); ?>"
-                                class="lazy-load attachment-original size-original" alt="" srcset=""
+                                class="lazy-load attachment-original size-original" alt="Vinhomes Green Paradise Cần Giờ - Hình ảnh giới thiệu 2" srcset=""
                                 sizes="(max-width: 1024px) 100vw, 1024px">
                         </div>
 

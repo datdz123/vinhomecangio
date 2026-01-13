@@ -70,7 +70,7 @@
                                   <img decoding="async" width="1600" height="500"
                                       src="<?php echo esc_url($img_url); ?>"
                                       data-src="<?php echo esc_url($img_url); ?>"
-                                      class="lazy-load attachment-original size-original" alt="" srcset=""
+                                      class="lazy-load attachment-original size-original" alt="<?php echo esc_attr($title); ?>" srcset=""
                                       sizes="(max-width: 1600px) 100vw, 1600px">
                               </div>
                           </div>

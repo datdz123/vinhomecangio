@@ -511,5 +511,11 @@ $list_slide = get_field('list_slide');
             height: 150px;
             --divider-width: 100%;
         }
+        .tab-panels p{
+            width:100%;
+            margin:20px auto;
+            max-width:100%;
+        }
     </style>
 </section>
+

@@ -16,14 +16,14 @@ $list_content = get_field('list_content');
                 <div class="col-inner">
 
 
-                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #095c63;"><?php echo esc_html($title); ?></span></h2>
+                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #003366 !important"><?php echo esc_html($title); ?></span></h2>
                 </div>
             </div>
 
 
 
             <div id="col-1904818359" class="col small-12 large-12">
-                <div class="col-inner">
+                <div class="col-inne custom-color" style="color:#003366">
 
 
                     <?php echo $content; ?>
@@ -193,58 +193,7 @@ $list_content = get_field('list_content');
                     <p style="text-align: center;"><strong>Đăng ký ngay để nhận tư vấn chi tiết về thông
                             tin dự án Vinhomes Green Paradise Cần Giờ</strong></p>
 
-                    <div class="wpcf7 no-js" id="wpcf7-f13465-p13107-o1" lang="vi" dir="ltr"
-                        data-wpcf7-id="13465">
-                        <div class="screen-reader-response">
-                            <p role="status" aria-live="polite" aria-atomic="true"></p>
-                            <ul></ul>
-                        </div>
-                        <form action="/#wpcf7-f13465-p13107-o1" method="post" class="wpcf7-form init"
-                            aria-label="Form liên hệ" novalidate="novalidate" data-status="init">
-                            <fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7"
-                                    value="13465"><input type="hidden" name="_wpcf7_version"
-                                    value="6.1.1"><input type="hidden" name="_wpcf7_locale"
-                                    value="vi"><input type="hidden" name="_wpcf7_unit_tag"
-                                    value="wpcf7-f13465-p13107-o1"><input type="hidden"
-                                    name="_wpcf7_container_post" value="13107"><input type="hidden"
-                                    name="_wpcf7_posted_data_hash" value="">
-                            </fieldset>
-                            <div class="flex-row form-flat medium-flex-wrap">
-                                <div class="flex-col flex-grow">
-                                    <p><span class="wpcf7-form-control-wrap" data-name="text-629"><input
-                                                size="40" maxlength="400"
-                                                class="wpcf7-form-control wpcf7-text"
-                                                aria-invalid="false" placeholder="Tên của bạn" value=""
-                                                type="text" name="text-629"></span>
-                                    </p>
-                                </div>
-                                <div class="flex-col flex-grow">
-                                    <p><span class="wpcf7-form-control-wrap" data-name="tel-866"><input
-                                                size="40" maxlength="400"
-                                                class="wpcf7-form-control wpcf7-tel wpcf7-text wpcf7-validates-as-tel"
-                                                aria-invalid="false" placeholder="Số điện thoại"
-                                                value="" type="tel" name="tel-866"></span>
-                                    </p>
-                                </div>
-                                <div class="flex-col flex-grow">
-                                    <p><span class="wpcf7-form-control-wrap"
-                                            data-name="your-email"><input size="40" maxlength="400"
-                                                class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email"
-                                                aria-required="true" aria-invalid="false"
-                                                placeholder="Email của bạn" value="" type="email"
-                                                name="your-email"></span>
-                                    </p>
-                                </div>
-                                <div class="flex-col ml-half">
-                                    <p><input class="wpcf7-form-control wpcf7-submit has-spinner button"
-                                            type="submit" value="ĐĂNG KÝ">
-                                    </p>
-                                </div>
-                            </div><input type="hidden" class="wpcf7-pum" value="{"
-                                closepopup":false,"closedelay":0,"openpopup":false,"openpopup_id":0}"="">
-                            <div class="wpcf7-response-output" aria-hidden="true"></div>
-                        </form>
-                    </div>
+                    <?php echo do_shortcode('[contact-form-7 id="4d0e688" title="Form 2"]'); ?>
 
                 </div>
 

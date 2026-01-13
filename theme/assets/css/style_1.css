@@ -547,3 +547,14 @@
 		#moban p {
 			margin: 0;
 		}
+		.actions{
+			margin: auto;
+			text-align: center;
+		}
+		.wpcf7-spinner{
+			display:none;
+		}
+		input.wpcf7-form-control.wpcf7-submit.has-spinner.hs-button.primary.large {
+			background-color: red;
+			margin:auto;
+				}

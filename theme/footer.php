@@ -13,128 +13,244 @@
 ?>
 <footer id="footer" class="footer-wrapper">
 
-
-	<!-- FOOTER 1 -->
-
-	<!-- FOOTER 2 -->
+	<!-- FOOTER 2 COLUMNS -->
 	<div class="footer-widgets footer footer-2 dark">
-		<div class="row dark large-columns-2 mb-0">
-			<div id="text-4" class="col pb-0 widget widget_text">
+		<div class="row dark large-columns-2 mb-0" style="align-items: center;">
+
+			<!-- COLUMN 1: Logo + Description -->
+			<div id="footer-col-1" class="col pb-0 widget widget_text">
 				<div class="textwidget">
-					<p><span style="color: #003366;"><a style="color: #003366;" href="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png"><img decoding="async" class="aligncenter size-full wp-image-13021 lazyload" data-src="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png" alt="" width="1200" height="539" data-srcset="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png 1200w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-300x135.png 300w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-1024x460.png 1024w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-768x345.png 768w" data-sizes="(max-width: 1200px) 100vw, 1200px" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 1200px; --smush-placeholder-aspect-ratio: 1200/539;"></a></span></p>
-					<table>
-						<tbody>
-							<tr>
-								<td><span style="color: #003366;"><strong><span style="font-family: helvetica, arial, sans-serif;">Địa Chỉ</span></strong></span></td>
-								<td><span style="color: #003366;">Khu Đô Thị <strong>Vinhomes Grand Park</strong>, Thành Phố Thủ Đức, TPHCM</span></td>
-							</tr>
-							<tr>
-								<td><span style="color: #003366;"><strong><span style="font-family: helvetica, arial, sans-serif;">Hotline</span></strong></span></td>
-								<td><strong><span style="color: #003366;">092.1900.000</span></strong></td>
-							</tr>
-							<tr>
-								<td><span style="color: #003366;"><strong><span style="font-family: helvetica, arial, sans-serif;">Email</span></strong></span></td>
-								<td><strong><span style="font-family: helvetica, arial, sans-serif; color: #003366;">admin@vinhomecangio.vn</span></strong></td>
-							</tr>
-							<tr>
-								<td><span style="color: #003366;"><strong><span style="font-family: helvetica, arial, sans-serif;">Website</span></strong></span></td>
-								<td><strong><span style="font-family: helvetica, arial, sans-serif; color: #003366;">www.vinhomecangio.vn</span></strong></td>
-							</tr>
-						</tbody>
-					</table>
-					<p><span style="color: #003366;"><strong>Lưu ý:</strong> Thông tin, hình ảnh, các tiện ích trên website chỉ mang tính chất tương đối và có thể được điều chỉnh theo quyết định của Chủ đầu tư tại từng thời điểm đảm bảo phù hợp quy hoạch và thực tế thi công Dự án. Các thông tin, cam kết chính thức sẽ được quy định cụ thể tại Hợp đồng mua bán. Việc quản lý, vận hành và kinh doanh của khu đô thị sẽ theo quy định của Ban quản lý.</span></p>
+					<!-- Logo -->
+					<p>
+						<a href="<?php echo esc_url(home_url('/')); ?>">
+							<img decoding="async"
+								class="aligncenter lazyload"
+								data-src="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png"
+								alt="Vinhomes Cần Giờ Logo"
+								width="1200"
+								height="539"
+								data-srcset="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png 1200w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-300x135.png 300w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-1024x460.png 1024w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-768x345.png 768w"
+								data-sizes="(max-width: 1200px) 100vw, 1200px"
+								src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg=="
+								style="width: 200px">
+						</a>
+					</p>
+
+					<!-- Description from ACF -->
+					<?php
+					$description = get_field('description', 'option');
+					if ($description): ?>
+						<div class="custom-color" style="color: #003366 !important;">
+							<?php echo $description; ?>
+						</div>
+					<?php endif; ?>
 				</div>
 			</div>
-			<div id="text-11" class="col pb-0 widget widget_text"><span class="widget-title">Khu Đô Thị Vinhomes</span>
+
+			<!-- COLUMN 2: Contact Information -->
+			<div id="footer-col-2" class="col pb-0 widget widget_text">
+				<?php
+				$contact_title = get_field('title', 'option');
+				if ($contact_title): ?>
+					<span style="color: #003366; font-weight: bold;" class="widget-title"><?php echo esc_html($contact_title); ?></span>
+				<?php else: ?>
+					<span style="color: #003366; font-weight: bold;" class="widget-title">Thông Tin Liên Hệ</span>
+				<?php endif; ?>
+
 				<div class="is-divider small"></div>
 				<div class="textwidget">
-					<p><a href="https://vinhomecangio.vn/wp-content/uploads/2025/12/tien-ich.png"><img decoding="async" class="aligncenter size-full wp-image-14671 lazyload" data-src="https://vinhomecangio.vn/wp-content/uploads/2025/12/tien-ich.png" alt="" width="653" height="404" data-srcset="https://vinhomecangio.vn/wp-content/uploads/2025/12/tien-ich.png 653w, https://vinhomecangio.vn/wp-content/uploads/2025/12/tien-ich-300x186.png 300w" data-sizes="(max-width: 653px) 100vw, 653px" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 653px; --smush-placeholder-aspect-ratio: 653/404;"></a></p>
-					<p><span style="color: #003366;">Tiện ích phần mềm thông minh Vinhomes Cần Giờ sẵn sàng trên các nền tảng di động phổ biển. Tất cả các nhu cầu đã được gói gọn trong một công cụ để giúp cuộc sống của bạn tại Vinhomes Cần Giờ trở nên thuận tiện nhất có thể. Từ việc đăng ký dịch vụ, cho đến giao tiếp với ban quản lý / bộ phận Chăm sóc khách hàng. Tất cả trong một!</span></p>
-					<p><span style="color: #003366;"><strong><a style="color: #003366;" href="https://vinhomecangio.vn/">Vinhome Cần Giờ</a></strong></span><br>
-						<span style="color: #003366;"><strong><a style="color: #003366;" href="https://vinhomecangio.vn/">Vinhomes Cần Giờ</a></strong></span><br>
-						<span style="color: #003366;"><strong><a style="color: #003366;" href="https://vinhomecangio.vn/">Vinhomes Green Paradise</a><br>
-								<a style="color: #003366;" href="https://vinhomecangio.vn/">Vinhomes Green Paradise Cần Giờ</a></strong></span><span style="color: #003366;"><strong><br>
-							</strong></span>
-					</p>
+					<div class="footer-contact-list">
+
+						<?php
+						// Get ACF Repeater
+						$list_info = get_field('list_info', 'option');
+
+						if ($list_info && is_array($list_info)):
+							foreach ($list_info as $item):
+								$icon_id = $item['icon'];
+								$content = $item['content'];
+
+								if ($icon_id || $content):
+						?>
+									<div class="contact-item">
+										<?php if ($icon_id):
+											$icon_url = wp_get_attachment_image_url($icon_id, 'full');
+											$icon_alt = get_post_meta($icon_id, '_wp_attachment_image_alt', true);
+										?>
+											<img src="<?php echo esc_url($icon_url); ?>"
+												alt="<?php echo esc_attr($icon_alt); ?>"
+												width="20"
+												height="20"
+												style="flex-shrink: 0; margin-top: 3px;">
+										<?php endif; ?>
+
+										<?php if ($content): ?>
+											<div class="contact-content">
+												<span class="custom-color">
+													<?php echo $content; ?>
+												</span>
+											</div>
+										<?php endif; ?>
+									</div>
+							<?php
+								endif;
+							endforeach;
+						else:
+							// Fallback content if no ACF data
+							?>
+							<!-- Address -->
+							<div class="contact-item">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#003366" />
+								</svg>
+								<div class="contact-content">
+									<span style="color: #003366;"><strong style="font-family: helvetica, arial, sans-serif;">Địa Chỉ:</strong> Khu Đô Thị <strong>Vinhomes Grand Park</strong>, Thành Phố Thủ Đức, TPHCM</span>
+								</div>
+							</div>
+
+							<!-- Hotline -->
+							<div class="contact-item">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#003366" />
+								</svg>
+								<div class="contact-content">
+									<span style="color: #003366;"><strong style="font-family: helvetica, arial, sans-serif;">Hotline:</strong> <a href="tel:0921900000" style="color: #003366; text-decoration: none; font-weight: bold;">092.1900.000</a></span>
+								</div>
+							</div>
+
+							<!-- Email -->
+							<div class="contact-item">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#003366" />
+								</svg>
+								<div class="contact-content">
+									<span style="color: #003366;"><strong style="font-family: helvetica, arial, sans-serif;">Email:</strong> <a href="mailto:admin@vinhomecangio.vn" style="font-family: helvetica, arial, sans-serif; color: #003366; text-decoration: none; font-weight: bold;">admin@vinhomecangio.vn</a></span>
+								</div>
+							</div>
+
+							<!-- Website -->
+							<div class="contact-item">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z" fill="#003366" />
+								</svg>
+								<div class="contact-content">
+									<span style="color: #003366;"><strong style="font-family: helvetica, arial, sans-serif;">Website:</strong> <a href="<?php echo esc_url(home_url('/')); ?>" style="font-family: helvetica, arial, sans-serif; color: #003366; text-decoration: none; font-weight: bold;">www.vinhomecangio.vn</a></span>
+								</div>
+							</div>
+						<?php endif; ?>
+
+					</div>
+
+					<style>
+						.footer-contact-list {
+							display: flex;
+							flex-direction: column;
+							gap: 15px;
+						}
+
+						.contact-item {
+							display: flex;
+							align-items: flex-start;
+							gap: 12px;
+						}
+
+						.contact-item svg {
+							width: 20px;
+							height: 20px;
+							margin-top: 3px;
+							flex-shrink: 0;
+						}
+
+						.contact-content {
+							display: flex;
+							flex-direction: column;
+							gap: 4px;
+							flex: 1;
+						}
+
+						.contact-content strong:first-child {
+							margin-bottom: 2px;
+						}
+
+						.contact-item a:hover {
+							opacity: 0.8;
+						}
+					</style>
+				</div>
+			</div>
+
+		</div>
+	</div>
+
+	<!-- Copyright Footer -->
+	<div class="absolute-footer dark medium-text-center text-center">
+		<div class="container clearfix">
+			<div class="footer-primary pull-left">
+				<div class="copyright-footer">
+					<?php
+					$copyright = get_field('coppy_right', 'option');
+					if ($copyright):
+						echo $copyright;
+					else: ?>
+						© Bản Quyền: <a href="<?php echo esc_url(home_url('/')); ?>">Vinhomes Cần Giờ</a>
+					<?php endif; ?>
 				</div>
 			</div>
 		</div>
 	</div>
 
-
-
-	<div class="absolute-footer dark medium-text-center text-center">
-		<div class="container clearfix">
-
-
-			<div class="footer-primary pull-left">
-				<div class="copyright-footer">
-					© Bản Quyền: <a href="https://vinhomecangio.vn/">Vinhomes Cần Giờ</a> </div>
-			</div>
-		</div>
-	</div>
-
-	<a href="#top" class="back-to-top button icon invert plain fixed bottom z-1 is-outline round hide-for-medium" id="top-link" aria-label="Go to top"><i class="icon-angle-up"></i></a>
+	<!-- Back to Top Button -->
+	<a href="#top" class="back-to-top button icon invert plain fixed bottom z-1 is-outline round hide-for-medium" id="top-link" aria-label="Go to top">
+		<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" fill="currentColor" />
+		</svg>
+	</a>
 
 </footer>
 
-
 <?php wp_footer(); ?>
+
+<!-- Mobile Menu -->
 <div id="main-menu" class="mobile-sidebar no-scrollbar mfp-hide">
-
-
-	<div class="sidebar-menu no-scrollbar ">
-
-
+	<div class="sidebar-menu no-scrollbar">
 		<ul class="nav nav-sidebar nav-vertical nav-uppercase" data-tab="1">
-			<li
-				class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-13107 current_page_item menu-item-13170">
-				<a href="https://vinhomecangio.vn/" aria-current="page">VINHOMES CẦN GIỜ</a>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-13107 current_page_item menu-item-13170">
+				<a href="<?php echo esc_url(home_url('/')); ?>" aria-current="page">VINHOMES CẦN GIỜ</a>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13172">
-				<a href="https://vinhomecangio.vn/#tongquan" aria-current="page">TỔNG QUAN</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13172">
+				<a href="<?php echo esc_url(home_url('/#tongquan')); ?>" aria-current="page">TỔNG QUAN</a>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13171">
-				<a href="https://vinhomecangio.vn/#vitri" aria-current="page">VỊ TRÍ</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13171">
+				<a href="<?php echo esc_url(home_url('/#vitri')); ?>" aria-current="page">VỊ TRÍ</a>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13173">
-				<a href="https://vinhomecangio.vn/#tienich" aria-current="page">TIỆN ÍCH</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13173">
+				<a href="<?php echo esc_url(home_url('/#tienich')); ?>" aria-current="page">TIỆN ÍCH</a>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-has-children menu-item-13174">
-				<a href="https://vinhomecangio.vn/#matbang" aria-current="page">MẶT BẰNG</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-has-children menu-item-13174">
+				<a href="<?php echo esc_url(home_url('/#matbang')); ?>" aria-current="page">MẶT BẰNG</a>
 				<ul class="sub-menu nav-sidebar-ul children">
-					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14443"><a
-							href="https://vinhomecangio.vn/wp-content/uploads/2025/11/Khu-A-Vinhomes-cangio.pdf">Khu
-							A – The Haven Bay</a></li>
-					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14444"><a
-							href="https://vinhomecangio.vn/Mat-bang-Khu-B-vinhomesgreenparadise.pdf">Khu B – The
-							Green Bay</a></li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14443">
+						<a href="<?php echo esc_url(home_url('/wp-content/uploads/2025/11/Khu-A-Vinhomes-cangio.pdf')); ?>">Khu A – The Haven Bay</a>
+					</li>
+					<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14444">
+						<a href="<?php echo esc_url(home_url('/Mat-bang-Khu-B-vinhomesgreenparadise.pdf')); ?>">Khu B – The Green Bay</a>
+					</li>
 				</ul>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13175">
-				<a href="https://vinhomecangio.vn/#tiendo" aria-current="page">TIẾN ĐỘ</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13175">
+				<a href="<?php echo esc_url(home_url('/#tiendo')); ?>" aria-current="page">TIẾN ĐỘ</a>
 			</li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13802">
-				<a href="https://vinhomecangio.vn/#phaply" aria-current="page">PHÁP LÝ</a>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13802">
+				<a href="<?php echo esc_url(home_url('/#phaply')); ?>" aria-current="page">PHÁP LÝ</a>
 			</li>
-			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-13506"><a
-					href="https://vinhomecangio.vn/tin-tuc/">TIN TỨC</a></li>
-			<li
-				class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13176">
-				<a href="https://vinhomecangio.vn/#lienhe" aria-current="page">LIÊN HỆ</a>
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-13506">
+				<a href="<?php echo esc_url(home_url('/tin-tuc/')); ?>">TIN TỨC</a>
+			</li>
+			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-13176">
+				<a href="<?php echo esc_url(home_url('/#lienhe')); ?>" aria-current="page">LIÊN HỆ</a>
 			</li>
 		</ul>
-
-
 	</div>
-
-
 </div>
 
 <script type="speculationrules">
@@ -166,36 +282,25 @@ $img_form_url = $img_form ? wp_get_attachment_image_url($img_form, 'full') : '';
 			<p style="text-align: center;"><span style="color: #ff0000; font-size: 150%;"><strong>
 						<?php echo esc_html(get_field('title_form', 'option')); ?>
 					</strong></span></p>
+
 			<?php if ($img_form_url) : ?>
-				<p><a href="<?php echo esc_url($img_form_url); ?>"><img fetchpriority="high"
-							decoding="async" class="aligncenter size-full wp-image-12815" src="<?php echo esc_url($img_form_url); ?>"
-							alt="" width="900" height="330"></a><br>
-					<script charset="utf-8" type="text/javascript" src="js/v2.js"></script><br>
-					<script>
-						hbspt.forms.create({
-							portalId: "45147010",
-							formId: "bc44e154-9d64-4261-96be-462c31a7bf48",
-							region: "na1"
-						});
-					</script><br>
-					<script>
-						setInterval(function() {
-							var iframes = document.querySelectorAll('iframe.hs-form-iframe');
-							var styleContent = '.hs-form__virality-link {display: none;}';
-							iframes.forEach(function(iframe) {
-								var iframeDoc = iframe.contentWindow.document;
-								if (!iframeDoc.querySelector('style[data-virality-style]')) {
-									var style = document.createElement('style');
-									style.type = 'text/css';
-									style.setAttribute('data-virality-style', 'true');
-									style.innerHTML = styleContent;
-									iframeDoc.head.appendChild(style);
-								}
-							});
-						}, 1000);
-					</script>
+				<p style="text-align: center;">
+					<a href="<?php echo esc_url($img_form_url); ?>">
+						<img fetchpriority="high"
+							decoding="async"
+							class="aligncenter size-full wp-image-12815"
+							src="<?php echo esc_url($img_form_url); ?>"
+							alt=""
+							width="900"
+							height="330">
+					</a>
 				</p>
 			<?php endif; ?>
+
+			<!-- Contact Form 7 Shortcode -->
+			<div class="popup-form-wrapper">
+				<?php echo do_shortcode('[contact-form-7 id="aaa75a2" title="Liên hệ"]'); ?>
+			</div>
 		</div>
 
 
@@ -206,6 +311,11 @@ $img_form_url = $img_form ? wp_get_attachment_image_url($img_form, 'full') : '';
 
 </div>
 <style>
+	.custom-color p {
+		color: #003366 !important;
+		margin-bottom: 4px;
+	}
+
 	.bottom-contact {
 		display: none
 	}

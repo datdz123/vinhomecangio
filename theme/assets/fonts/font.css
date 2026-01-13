@@ -1,5 +1,25 @@
 @font-face {
-    font-family: "SVN-Poppins";
-    src: url(./SVN-PoppinsRegular.ttf);
-    font-weight: 400;
+    font-family: "fl-icons";
+    src: url('./fonts/fl-icons.eot');
+    src: url('./fonts/fl-icons.eot?#iefix') format('embedded-opentype'),
+         url('./fonts/fl-icons.woff2') format('woff2'),
+         url('./fonts/fl-icons.woff') format('woff'),
+         url('./fonts/fl-icons.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* Icon font class */
+[class^="fl-icon-"],
+[class*=" fl-icon-"] {
+    font-family: "fl-icons" !important;
+    speak: never;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
