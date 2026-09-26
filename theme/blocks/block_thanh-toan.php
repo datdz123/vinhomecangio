@@ -15,7 +15,7 @@ $content = get_field('content');
 
 
 
-    <div class="section-content relative">
+    <div class="section-content relative" id="tiendo">
 
         <div class="row" id="row-1859888356">
 

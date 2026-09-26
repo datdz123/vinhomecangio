@@ -16,7 +16,7 @@ $list_content = get_field('list_content');
                 <div class="col-inner">
 
 
-                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #003366 !important"><?php echo esc_html($title); ?></span></h2>
+                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #003366 !important; "><?php echo esc_html($title); ?></span></h2>
                 </div>
             </div>
 
@@ -165,9 +165,9 @@ $list_content = get_field('list_content');
                         <div class="img-inner dark">
                             <img decoding="async" width="1200" height="539"
                                 src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%201200%20539%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E"
-                                data-src="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png"
+                                data-src="https://duanbcons.vn/wp-content/uploads/2026/03/Logo_du_an_Bcons_Center_City_phuong_Dong_Hoa-1.png"
                                 class="lazy-load attachment-original size-original" alt="" srcset=""
-                                data-srcset="https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2.png 1200w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-300x135.png 300w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-1024x460.png 1024w, https://vinhomecangio.vn/wp-content/uploads/2024/06/logo-Vinhomes-2-768x345.png 768w"
+                                data-srcset="https://duanbcons.vn/wp-content/uploads/2026/03/Logo_du_an_Bcons_Center_City_phuong_Dong_Hoa-1.png 1200w, https://duanbcons.vn/wp-content/uploads/2026/03/Logo_du_an_Bcons_Center_City_phuong_Dong_Hoa-1.png 300w, https://duanbcons.vn/wp-content/uploads/2026/03/Logo_du_an_Bcons_Center_City_phuong_Dong_Hoa-1.png 1024w, https://duanbcons.vn/wp-content/uploads/2026/03/Logo_du_an_Bcons_Center_City_phuong_Dong_Hoa-1.png 768w"
                                 sizes="(max-width: 1200px) 100vw, 1200px">
                         </div>
 
@@ -191,7 +191,7 @@ $list_content = get_field('list_content');
                     </div>
 
                     <p style="text-align: center;"><strong>Đăng ký ngay để nhận tư vấn chi tiết về thông
-                            tin dự án Vinhomes Green Paradise Cần Giờ</strong></p>
+                            tin dự án Bcons Center City</strong></p>
 
                     <?php echo do_shortcode('[contact-form-7 id="4d0e688" title="Form 2"]'); ?>
 

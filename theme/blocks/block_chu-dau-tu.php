@@ -3,7 +3,7 @@ $title = get_field('title');
 $content = get_field('content');
 $list_img = get_field('list_img');
 ?>
-<span class="scroll-to" data-label="Scroll to: #chudautu" data-bullet="true" data-link="#chudautu"
+<span id="chu-dau-tu" class="scroll-to" data-label="Scroll to: #chudautu" data-bullet="true" data-link="#chudautu"
     data-title="Chủ Đầu Tư"><a name="chudautu"></a></span>
 <section class="section" id="section_2016834027">
     <div class="bg section-bg fill bg-fill  bg-loaded">
@@ -24,7 +24,7 @@ $list_img = get_field('list_img');
                 <div class="col-inner">
 
 
-                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #095c63;"><?php echo esc_html($title); ?></span></h2>
+                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #095c63; font-weight:600"><?php echo esc_html($title); ?></span></h2>
                 </div>
             </div>
 

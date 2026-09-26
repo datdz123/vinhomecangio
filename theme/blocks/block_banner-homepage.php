@@ -126,8 +126,7 @@ if (!empty($block['data']['preview_image_help']) && !empty($is_preview)): ?>
 												<div class="text-inner text-center">
 
 													<h1 class="uppercase" style="text-align: center;"><span
-															style="color: #f7ddb2; font-size: 100%;"><strong>Vinhomes
-																Green Paradise Cần Giờ</strong></span></h1>
+															style="color: #f7ddb2; font-size: 100%;"><strong><?php echo $title; ?></strong></span></h1>
 												</div>
 											</div>
 										</div>

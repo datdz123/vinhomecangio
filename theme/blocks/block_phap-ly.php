@@ -24,7 +24,7 @@ $list_file = get_field('list_file');
                 <div class="col-inner">
 
 
-                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #095c63;"><?php echo esc_html($title); ?></span></h2>
+                    <h2 style="text-align: center;"><span style="font-size: 150%; color: #095c63; font-weight:600";><?php echo esc_html($title); ?></span></h2>
                 </div>
             </div>
 

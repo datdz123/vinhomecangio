@@ -2,8 +2,14 @@
 /node_modules
 /vendor
 
-# Ignore generated JavaScript files:
-*.min.js
+# Ignore generated theme script:
+/theme/js/script.min.js
+
+# Do not ignore vendor / ACF / theme asset libraries:
+!/theme/inc/acf/**
+!/theme/assets/**
+!/theme/js/block-editor.min.js
+!/theme/js/tailwind-typography-classes.min.js
 
 # Ignore generated CSS files:
 style.css

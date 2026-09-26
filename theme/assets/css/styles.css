@@ -174,3 +174,12 @@ form.submitting .wpcf7-spinner {
 .wpcf7-reflection > output[hidden] {
 	display: none;
 }
+
+.fill.banner-link {
+	left: -30px !important;
+}
+
+.bg-fill {
+	background-position: 54% 50% !important;
+}
+

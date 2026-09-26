@@ -253,6 +253,11 @@ require get_template_directory() . '/inc/customizer-widget.php';
  * Customizer Block.
  */
 require get_template_directory() . '/inc/customizer-block.php';
+
+/**
+ * ACF Block Iframe Compatibility for WordPress 7.1+
+ */
+require get_template_directory() . '/inc/acf-iframe-compat.php';
 /**
  * Hide Custom Theme
  */
